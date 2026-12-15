@@ -1,0 +1,17 @@
+solver:
+  pde_tolerance: 1.0e-6  # Infinity norm of the projected physical residual.
+  eigen_tolerance: 1.0e-6  # Euclidean norm of the normalized eigenpair residual.
+  eigen_max_iterations: 1024
+  direction_eps_factor: 64
+  coarse_n: 32
+
+experiment:
+  grids: [64, 128, 256, 512]
+  repeats: 3
+  device: cpu
+  compiled: true
+  wall_cap_seconds: 300.0
+
+reference:
+  n: 1024
+  wall_cap_seconds: 21600
